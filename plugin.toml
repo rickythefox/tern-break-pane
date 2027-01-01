@@ -1,0 +1,6 @@
+schema = 1
+id = "break-pane"
+name = "Break pane"
+version = "0.1.0"
+description = "Moves the focused pane into a new tab with Ctrl+B !, like tmux's break-pane"
+window = "window.luau"

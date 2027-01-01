@@ -1,0 +1,18 @@
+# Ctrl+B ! moves the focused pane of a split into a new last tab and shows it.
+ready
+run "echo ONE"
+tab new
+run "echo OTHER"
+previous-tab
+split right
+run "echo TWO"
+shot before
+key Ctrl+b
+key Shift+!
+wait 1000
+shot after
+# The pane is now alone in its tab: pressing it again changes nothing.
+key Ctrl+b
+key Shift+!
+wait 1000
+shot alone
